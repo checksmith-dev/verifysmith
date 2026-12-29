@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.checksmith/verifysmith",
+  "title": "Checksmith VerifySmith — Email, Domain, DNS Auth & RDAP Intelligence",
+  "description": "Email deliverability, disposable detection, RDAP age, SPF/DMARC/DKIM & batch check ($0.01 x402).",
+  "version": "1.0.0",
+  "websiteUrl": "https://verifysmith.checksmith.dev",
+  "repository": {
+    "url": "https://github.com/checksmith-dev/verifysmith",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://verifysmith.checksmith.dev/mcp"
+    }
+  ]
+}
